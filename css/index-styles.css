@@ -1,0 +1,225 @@
+/*
+use this color: #08132d
+try this gray: #353a3f
+
+radial-gradient(
+    circle at 50% 50%,
+    #4A2E26 0%,
+    #1b110f 5%,
+    #110B11 95%
+  );
+
+  @media () {
+  }
+*/
+
+html { 
+    box-sizing: border-box;
+}
+
+*, *::before, *::after {
+    box-sizing: inherit;
+    margin: 0;
+    padding: 0;
+}
+
+.top-nav{
+    background-color:black;
+    overflow: hidden;
+
+}
+
+.top-nav a{
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 0.75%;
+    float: right;
+}
+
+.top-nav a:hover{
+    background-color: #3859b4;
+}
+
+body{
+    color: white;
+    font-family: Helvetica, Arial, sans-serif;
+}
+
+
+
+.top-section{
+    background: linear-gradient(to bottom, #3859b4, #323bff);
+    height: 35vh;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.top-section h1{
+    font-size: 3rem;
+}
+
+
+.project-section{
+    background: #180f0d;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    height: fit-content;
+    padding: 2rem 0 4rem 0;
+}
+
+.footer-section{
+    background: linear-gradient(to top, #3859b4, #323bff);
+    height: 35vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.grid-container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    grid-column-gap: 1.5rem;
+    grid-row-gap: 3rem;
+    padding-top: 2.5%;
+    margin-top: 30px;
+    margin-bottom: 7rem;
+}
+
+.card{    
+    max-width: 375px;
+    max-height: 375px;
+    text-align: center;
+    border: 1.5px solid #69453b;
+}
+
+.card p{
+    padding: 3px;
+    background-color:#69453b;
+    margin: 0;
+}
+
+.card img{
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+    display: block;
+}
+
+.card a{
+    
+    color: white;
+    overflow: hidden;
+    text-decoration: none;
+}
+.c1{
+    margin-top: 1%;
+    max-width: 600px;
+    max-height: 600px;
+    border: 1.5px solid #69453b;
+}
+
+.misc-container{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-column-gap: 1.5rem;
+    padding-top: 1%;
+}
+
+.card2{    
+    max-width: 200px;
+    max-height: 200px;
+    border: 1.5px solid #69453b;
+}
+
+.card2 img{
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+    display: block;
+}
+
+.card2 p{
+    padding: 3px;
+    background-color:#69453b;
+    margin: 0;
+    color:white;
+    text-align: center;
+}
+
+.card2 video{
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+    display: block;
+}
+
+.email{
+    color: white;
+}
+
+@media screen and (max-width: 768px) { 
+    /* 1. Single column grid container &amp; flexible rows */ 
+    .grid-container { 
+        grid-template-columns: 1fr; 
+        grid-template-rows: auto; /* Overrides the fixed repeat(2, 1fr) desktop row setting */ 
+        justify-items: center; 
+    } 
+    /* 2. Responsive card sizing so nothing overflows mobile viewports */
+    .card { 
+        max-width: 72.5vw; /* Scales card down if screen width is smaller than 375px */ 
+        width: 100%; 
+        max-height: none; 
+        } 
+    /* 3. Scale down featured top card */ 
+    .c1 { 
+        max-width: 85vw; /* Overrides the desktop 600px max-width */ 
+        width: 100%; 
+        max-height: none; 
+    } 
+    /* 4. Single column for misc. container */ 
+    .misc-container { 
+        grid-template-columns: 1fr; 
+        justify-items: center; 
+    } 
+    .card2 { 
+        max-width: 60vw; 
+        width: 100%; 
+        max-height: none; 
+        padding-bottom: 1rem;
+    }
+
+
+    .top-section h1{
+    font-size: 2rem;
+}
+
+    .top-section h2{
+    font-size: 1rem;
+}
+
+    .footer-section{
+        text-align: center;
+    }
+
+    .footer-section h1{
+    font-size: 2rem;
+}
+
+    .footer-section h2{
+    font-size: 1rem;
+}
+
+    .top-nav a{
+    padding: 1.25%;
+}
+}

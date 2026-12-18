@@ -1,0 +1,93 @@
+/*
+use this color: #08132d
+try this gray: #353a3f
+*/
+
+.top-nav{
+    background-color:black;
+    overflow: hidden;
+}
+
+.top-nav a{
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 0.75%;
+    float: right;
+}
+
+.top-nav a:hover{
+    background-color: #3859b4;
+}
+
+.center-div{
+    display: flex;
+    width: 100%;
+    justify-content: center;
+
+}
+
+.sectiondiv{
+    margin: auto;
+    padding: 0;
+}
+
+.content{
+    text-align: center;
+}
+
+.list-container{
+    text-align: center;
+}
+
+ul{
+    display: inline-block;
+    text-align: left;
+    max-width: 80vw;
+}
+
+video{
+    display: block;
+    margin: auto;
+    height: auto;
+}
+
+body{
+    margin: 0;
+    background-color: #2b2d31;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+video{
+    max-width: 640px; 
+    max-height: auto; 
+}
+
+@media screen and (max-width: 768px) { 
+
+    h1{
+        font-size: 1.85rem;
+    }
+
+    h2{
+        font-size: 1rem;
+    }
+
+    p{
+        font-size: .85rem;
+    }
+
+    li{
+        font-size: .85rem;
+    }
+
+    video{
+        max-width: 70vw; 
+        width: 100%; 
+        max-height: none; 
+    }
+
+    .top-nav a{
+    padding: 1.25%;
+}
+}

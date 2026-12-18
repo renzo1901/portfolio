@@ -1,0 +1,20 @@
+.top-nav{
+    background-color:black;
+    overflow: hidden;
+
+}
+
+.top-nav a{
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 0.75%;
+    float: right;
+}
+
+.top-nav a:hover{
+    background-color: #3859b4;
+}
+
+body{
+    margin: 0;
+}
